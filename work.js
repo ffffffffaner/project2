@@ -8,7 +8,12 @@ function replace(word) {
   });
   document.querySelectorAll(".underLine").forEach((element) => {
     element.addEventListener("click", () => {
-      alert(`You clicked on the word: ${word}`);
+      const wordItself = document.getElementById("word-itself");
+      const wordMeaning = document.getElementById("word-meaning");
+      wordItself.textContent = word;
+      wordMeaning.textContent =word;
+      const bottomSheet = document.querySelector(".bottom-sheet");
+      bottomSheet.classList.add("show");
     });
   });
 }
@@ -17,4 +22,12 @@ const inputword = document.getElementById("input");
 submitButton.addEventListener("click", () => {
   const word = inputword.value.trim();
 replace(word);
+});
+
+const body = document.body;
+body.addEventListener("click", (event) => {
+  const bottomSheet = document.querySelector(".bottom-sheet");
+  if (!event.target.closest(".bottom-sheet") && !event.target.closest(".underLine")) {
+    bottomSheet.classList.remove("show");
+  }
 });

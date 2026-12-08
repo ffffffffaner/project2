@@ -75,3 +75,49 @@ padding: 15px;
   align-items: center;
   margin-bottom: 20px;
 }
+#input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+#submit {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+#submit:hover {
+  background-color: #e0e0e0;
+}
+.bottom-sheet {
+  height:30vh;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f3f7ee;
+  border-top: 2px solid rgb(45, 46, 45);
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 10px 10px 0 0;
+  transform: translateY(100%);
+  transition: transform 0.3s ease-in-out;
+}
+.bottom-sheet.show {
+  transform: translateY(0);
+}
+#word-itself {
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+#word-meaning {
+  font-size: 25px;
+  text-align: center;
+  margin-top: 10px;
+}
